@@ -1,0 +1,23 @@
+.dashboardContainer {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #f9f9fa; /* Light background for the dashboard */
+}
+
+.mainContent {
+  flex: 1;
+  height: 100%;
+  overflow-y: auto;
+  padding: var(--spacing-2xl);
+}
+
+@media (max-width: 1024px) {
+  .dashboardContainer {
+    flex-direction: column;
+  }
+  
+  .mainContent {
+    padding: var(--spacing-md);
+  }
+}

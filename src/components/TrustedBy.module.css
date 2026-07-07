@@ -1,0 +1,139 @@
+.trustedBy {
+  background-color: var(--color-bg-darker);
+  border-top: 1px solid var(--color-border-dark);
+  border-bottom: 1px solid var(--color-border-dark);
+  padding: var(--spacing-xl) 0;
+}
+
+.trustedContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-text-secondary-dark);
+  letter-spacing: 1px;
+  line-height: 1.4;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2xl);
+  flex: 1;
+  justify-content: center;
+  opacity: 0.6;
+  filter: grayscale(100%);
+  transition: opacity var(--transition-normal);
+}
+
+.logos:hover {
+  opacity: 1;
+}
+
+.logo {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.logoP {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid white;
+  border-radius: 50%;
+  font-size: 0.8rem;
+}
+
+.logoN {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: -1px;
+}
+
+.logoM {
+  font-family: var(--font-body);
+  font-weight: 500;
+  letter-spacing: 2px;
+  font-size: 1.1rem;
+}
+
+.logoH {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.logoR {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.logoT {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.9rem;
+  line-height: 1;
+  text-align: center;
+  width: 80px;
+}
+
+.stats {
+  border-left: 1px solid var(--color-border-dark);
+  padding-left: var(--spacing-lg);
+}
+
+.statNumber {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--color-accent-primary);
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-sm);
+}
+
+.statUnit {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 500;
+  color: white;
+}
+
+.statDesc {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary-dark);
+  margin-top: 4px;
+}
+
+@media (max-width: 1024px) {
+  .trustedContainer {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .stats {
+    border-left: none;
+    border-top: 1px solid var(--color-border-dark);
+    padding-left: 0;
+    padding-top: var(--spacing-lg);
+  }
+}

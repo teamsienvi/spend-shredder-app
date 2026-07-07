@@ -1,0 +1,94 @@
+.compareSection {
+  background-color: var(--color-bg-light);
+  padding-top: var(--spacing-4xl);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--color-border-light);
+  background-color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.table th {
+  padding: var(--spacing-lg);
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  background-color: #222;
+  color: white;
+  font-weight: 700;
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.featureHeader {
+  text-align: left;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  color: var(--color-text-secondary-dark);
+  width: 30%;
+}
+
+.highlightHeader {
+  background-color: var(--color-accent-primary);
+  color: white;
+}
+
+.row {
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row:nth-child(even) {
+  background-color: var(--color-bg-card-light);
+}
+
+.table td {
+  padding: var(--spacing-lg);
+  font-size: 0.95rem;
+  color: var(--color-text-primary-light);
+}
+
+.featureName {
+  text-align: left;
+  font-weight: 600;
+}
+
+.highlightCell {
+  background-color: var(--color-accent-primary);
+  color: white;
+}
+
+.row:nth-child(even) .highlightCell {
+  background-color: #F03800; /* Slightly darker shade of accent for zebra striping */
+}
+
+.minus {
+  color: var(--color-text-secondary-light);
+  opacity: 0.5;
+}
+
+.minusWhite {
+  color: white;
+  opacity: 0.5;
+}
+
+@media (max-width: 768px) {
+  .table th, .table td {
+    padding: var(--spacing-md) var(--spacing-sm);
+    font-size: 0.85rem;
+  }
+  
+  .featureHeader {
+    width: 40%;
+  }
+}

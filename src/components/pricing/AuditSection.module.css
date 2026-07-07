@@ -1,0 +1,139 @@
+.auditSection {
+  background-color: var(--color-bg-light);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.sectionDesc {
+  color: var(--color-text-secondary-light);
+  font-size: 1.1rem;
+  margin-top: var(--spacing-md);
+}
+
+.auditCards {
+  display: flex;
+  gap: var(--spacing-xl);
+  justify-content: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.auditCard {
+  background-color: white;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-xl);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-2xl);
+  flex: 1;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+  transition: all var(--transition-normal);
+}
+
+.auditCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+  border-color: rgba(255, 62, 0, 0.2);
+}
+
+.iconContainer {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+.iconWrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--border-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.iconRed {
+  background-color: #1a0f0f;
+  color: #ef4444;
+}
+
+.iconOrange {
+  background-color: #1a1005;
+  color: var(--color-accent-primary);
+}
+
+.icon {
+  filter: drop-shadow(0 0 10px currentColor);
+}
+
+.cardTitle {
+  font-size: 1.3rem;
+  margin-bottom: 4px;
+  color: var(--color-text-primary-light);
+}
+
+.cardDesc {
+  color: var(--color-text-secondary-light);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.priceContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.price {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--color-text-primary-light);
+  line-height: 1;
+  display: flex;
+  align-items: baseline;
+}
+
+.currency {
+  font-size: 1.25rem;
+}
+
+.period {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary-light);
+  margin-bottom: var(--spacing-md);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn {
+  color: var(--color-accent-primary);
+  border-color: rgba(255, 62, 0, 0.3);
+  background-color: transparent;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.9rem;
+}
+
+.btn:hover {
+  background-color: rgba(255, 62, 0, 0.05);
+  border-color: var(--color-accent-primary);
+}
+
+@media (max-width: 1024px) {
+  .auditCards {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .auditCard {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .iconContainer {
+    flex-direction: column;
+  }
+}

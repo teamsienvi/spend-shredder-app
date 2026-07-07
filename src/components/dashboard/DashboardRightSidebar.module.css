@@ -1,0 +1,192 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.sparkleIcon {
+  color: #f59e0b; /* Amber */
+}
+
+.headerTitle {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text-primary-light);
+  margin-bottom: var(--spacing-xs);
+}
+
+.desc {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary-light);
+  line-height: 1.5;
+  margin-bottom: var(--spacing-lg);
+}
+
+.impactBox {
+  background-color: #FFF5F2; /* Very light orange */
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-md);
+  display: flex;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.impactIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: white;
+  color: var(--color-accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 5px rgba(255, 62, 0, 0.1);
+}
+
+.impactTitle {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-primary-light);
+  margin-bottom: 2px;
+}
+
+.impactDesc {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary-light);
+  line-height: 1.4;
+}
+
+.impactDesc strong {
+  color: #ef4444;
+}
+
+.actionBtn {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: white;
+  border: 1px solid rgba(255, 62, 0, 0.3);
+  color: var(--color-accent-primary);
+  font-weight: 600;
+  border-radius: var(--border-radius-md);
+  transition: all var(--transition-fast);
+}
+
+.actionBtn:hover {
+  background-color: rgba(255, 62, 0, 0.05);
+  border-color: var(--color-accent-primary);
+}
+
+.usageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.resetText {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary-light);
+}
+
+.usageItem {
+  margin-bottom: var(--spacing-lg);
+}
+
+.usageLabel {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-text-primary-light);
+  margin-bottom: var(--spacing-xs);
+}
+
+.progressBar {
+  height: 6px;
+  background-color: var(--color-border-light);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background-color: var(--color-accent-primary);
+  border-radius: 3px;
+}
+
+.secondaryBtn {
+  width: 100%;
+  padding: 0.6rem;
+  background-color: white;
+  border: 1px solid var(--color-border-light);
+  color: var(--color-text-primary-light);
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: var(--border-radius-md);
+  transition: all var(--transition-fast);
+  margin-top: var(--spacing-sm);
+}
+
+.secondaryBtn:hover {
+  background-color: var(--color-bg-card-light);
+}
+
+.helpCard {
+  background: white;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+}
+
+.helpHeader {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.helpIconWrapper {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--color-bg-light);
+  color: var(--color-text-secondary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.helpTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text-primary-light);
+  margin-bottom: 2px;
+}
+
+.helpDesc {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary-light);
+  line-height: 1.4;
+}
